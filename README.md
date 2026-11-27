@@ -1,61 +1,14 @@
-# עוזר הגדרות AI לימות המשיח
+# Run and deploy your AI Studio app
 
-אפליקציית React ו-TypeScript שמאפשרת לשאול בשפה טבעית כיצד להגדיר שלוחות ותפריטים במערכת ימות המשיח, ולקבל תשובה מסודרת עם מקורות.
+This contains everything you need to run your app locally.
 
-## יכולות
+## Run Locally
 
-- ממשק צ'אט בעברית.
-- הצעות התחלה לשאלות נפוצות, כגון הגדרת שלוחת תפריט והשמעת קבצים.
-- הצגת מצב טעינה וטיפול בשגיאות.
-- הצגת תשובות ומקורות שהוחזרו משירות Gemini.
-- עיצוב רספונסיבי המבוסס על רכיבי React.
+**Prerequisites:**  Node.js
 
-## טכנולוגיות
 
-- React 19
-- TypeScript
-- Vite
-- Google GenAI SDK (`@google/genai`)
-
-## הפעלה מקומית
-
-נדרשים Node.js ו-npm.
-
-```bash
-npm install
-```
-
-צרו קובץ `.env.local` בשורש הפרויקט והגדירו בו:
-
-```env
-GEMINI_API_KEY=your_gemini_api_key
-```
-
-לאחר מכן הפעילו:
-
-```bash
-npm run dev
-```
-
-לבניית גרסת production:
-
-```bash
-npm run build
-npm run preview
-```
-
-## מבנה הפרויקט
-
-- `App.tsx` – רכיב האפליקציה הראשי וניהול השיחה.
-- `components/` – רכיבי ממשק כגון קלט, הודעות, אייקונים ומצב טעינה.
-- `services/` – שירות התקשורת עם Gemini ואיתור הגדרות.
-- `types.ts` – טיפוסים לתשובות ולמקורות.
-- `index.html` – נקודת הכניסה של Vite.
-
-## פרטיות ואבטחה
-
-האפליקציה מציגה הבהרה שהיא כלי עזר בלתי רשמי ואינה מתחברת לחשבון ימות המשיח או מבקשת סיסמאות. יש לשמור את מפתח Gemini במשתנה סביבה ולא להעלות אותו ל-Git. מומלץ לוודא שמפתח ה-API אינו נשלח לקוד הדפדפן ושקריאות Gemini מתבצעות דרך שרת מאובטח.
-
-## הסתייגות
-
-ההמלצות הן כלי עזר בלבד. יש לאמת הגדרות חשובות מול התיעוד והפורום הרשמי של ימות המשיח לפני הטמעה במערכת פעילה.
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
